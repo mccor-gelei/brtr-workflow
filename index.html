@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新媒体运营工作流</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- ===== Sidebar ===== -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <h1>ContentOps</h1>
+    <span>新媒体运营工作流</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="#dashboard" class="nav-item active" data-route="dashboard">
+      <span class="nav-icon">📊</span> 仪表盘
+    </a>
+    <a href="#calendar" class="nav-item" data-route="calendar">
+      <span class="nav-icon">📅</span> 内容日历
+    </a>
+    <a href="#pipeline" class="nav-item" data-route="pipeline">
+      <span class="nav-icon">📋</span> 流水线看板
+    </a>
+    <a href="#templates" class="nav-item" data-route="templates">
+      <span class="nav-icon">📝</span> 脚本模板
+    </a>
+  </nav>
+</aside>
+
+<!-- ===== Main Content ===== -->
+<main class="main" id="mainContent">
+  <!-- Views are rendered by JS -->
+</main>
+
+<!-- ===== Modal Container ===== -->
+<div id="modalContainer"></div>
+
+<!-- ===== Scripts ===== -->
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/pipeline.js"></script>
+<script src="js/templates.js"></script>
+</body>
+</html>
